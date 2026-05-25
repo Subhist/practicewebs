@@ -25,6 +25,13 @@ export default function App() {
       method: "UPI",
       status: "Failed",
     },
+    {
+  id: "TXN-1004",
+  user: "Sneha Reddy",
+  amount: "₹1,999",
+  method: "PhonePe",
+  status: "Success",
+},
   ];
 
   return (
@@ -64,6 +71,11 @@ export default function App() {
           <div className="card">
             <h3>Transactions</h3>
             <h1>12,489</h1>
+          </div>
+          <div className="payment-box phonepe">
+            <h2>PhonePe</h2>
+            <h1>₹95,000</h1>
+            <button>Test PhonePe Payment</button>
           </div>
 
           <div className="card">
